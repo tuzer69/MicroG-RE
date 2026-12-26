@@ -186,7 +186,7 @@ Lütfen bir parola, PIN veya desen ekran kilidi ayarlayın."</string>
     <string name="hide_launcher_icon_dialog_message">Etkinleştirilirse MicroG, uygulama başlatıcınızda gizlenir. MicroG, cihazınızın sistem uygulama listesindeki uygulama bilgilerinden açılabılir.</string>
     <!-- Normal (icon) build: turning on "Hide icon in launcher" switches to the no-icon build. -->
     <string name="hide_launcher_icon_switch_title">Simgesiz sürüme geçilsin mi?</string>
-    <string name="hide_launcher_icon_switch_message">Bu sürüm simgesini gizleyemez. Gizlemek için MicroG, GitHub\'dan simgesiz sürümü indirecek ve bunun üzerine yükleyecektir. Hesaplarınız ve ayarlarınız korunur.\n\nArdından, MicroG\'yi cihaz ayarlarınızdaki Uygulama bilgileri sayfasından açın.</string>
+    <string name="hide_launcher_icon_switch_message">Bu sürüm simgesini gizleyemez. Gizlemek için MicroG, GitHub\'tan simgesiz sürümü indirecek ve bunun üzerine yükleyecektir. Hesaplarınız ve ayarlarınız korunur.\n\nArdından, MicroG\'yi cihaz ayarlarınızdaki Uygulama bilgileri sayfasından açın.</string>
     <string name="hide_launcher_icon_switch_action">İndir ve yükle</string>
     <string name="hide_launcher_icon_updating_title">Uygulama güncellenirken lütfen bekleyin</string>
     <string name="pref_language_title">Dil</string>
